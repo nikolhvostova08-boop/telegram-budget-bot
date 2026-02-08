@@ -1,0 +1,15 @@
+{
+  "name": "telegram-budget-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для учета семейного бюджета",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": ["telegram", "bot", "budget"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
